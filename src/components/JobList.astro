@@ -15,12 +15,12 @@ const { heading } = Astro.props;
   {
     activeJobs.length > 0 ? (
       <>
-        <h2 class="section-heading">{noBreak(heading)}</h2>
+        <h2 class="section-heading"><Fragment set:html={noBreak(heading)} /></h2>
         <ul class="job-list">
           {activeJobs.map((job) => (
             <li>
               <span class="badge">Aktuell</span>
-              <h3>{noBreak(job.title)}</h3>
+              <h3><Fragment set:html={noBreak(job.title)} /></h3>
               {job.employmentType.length > 0 && <p class="meta">{employmentText(job)} · Berlin-Moabit</p>}
               <a class="btn btn--pink" href={jobHref(job)}>
                 Stelle ansehen

@@ -17,28 +17,28 @@ const services = [
   {
     icon: IconPhysio,
     title: 'Physiotherapie, Basistherapien',
-    text: `Manuelle Therapie, Krankengymnastik, Fango und mehr – mit Kassenzulassung und über ${practiceYears} Jahren Erfahrung in Berlin Moabit.`,
+    text: `Ob Manuelle Therapie, Krankengymnastik, Massage oder Fango-Behandlung: Wir bieten das ganze Spektrum der Physiotherapie – mit Kassenzulassung und über ${practiceYears} Jahren Erfahrung in Berlin Moabit.`,
     href: '/physiotherapie/',
     linkLabel: 'Mehr zur Physiotherapie',
   },
   {
     icon: IconOsteo,
     title: 'Osteopathie',
-    text: `Über ${osteopathyYears} Jahre Erfahrung in allen Teilgebieten der Osteopathie – ganzheitlich und nachhaltig, besonders bei Säuglingen, Kindern und chronischen Beschwerden.`,
+    text: `Über ${osteopathyYears} Jahre Erfahrung in allen Teilgebieten der Osteopathie – einer Therapie, die den ganzen Menschen betrachtet. Besonders bei Säuglingen, Kindern und chronischen Beschwerden.`,
     href: '/osteopathie/',
     linkLabel: 'Mehr zur Osteopathie',
   },
   {
     icon: IconNeuro,
     title: 'Neurologische Physiotherapie',
-    text: 'Unsere Spezialität: Therapie bei neurologischen Erkrankungen wie Multipler Sklerose, Parkinson oder nach Schlaganfall – mit langjähriger Erfahrung.',
+    text: 'Unsere Spezialität: Therapie bei neurologischen Erkrankungen wie Multipler Sklerose, Parkinson oder nach Schlaganfall – mit Bobath, PNF, Zusatzausbildungen und langjähriger Erfahrung.',
     href: '/physiotherapie/neurologische-physiotherapie/',
     linkLabel: 'Mehr zur neurologischen Physiotherapie',
   },
   {
     icon: IconHome,
     title: 'Hausbesuche in Moabit und Umgebung',
-    text: 'Physiotherapie bei dir zu Hause – in ganz Moabit, rund um Stromstraße, Beusselstraße und Turmstraße.',
+    text: 'Nach einer OP, mit Gehhilfe oder bei starken Schmerzen: Wir kommen mit der Physiotherapie zu dir nach Hause – in Moabit, Tiergarten, Hansaviertel und Charlottenburg.',
     href: '/hausbesuche/',
     linkLabel: 'Mehr über unsere Hausbesuche',
   },
@@ -66,6 +66,34 @@ const faqs = [
     q: 'Nehmt ihr auch Kassenpatienten an – und wie schnell bekomme ich einen Termin?',
     a: 'Ja, wir behandeln sowohl Kassenpatienten als auch Privatpatienten. Termine vergeben wir so schnell wie möglich – ruf uns direkt an unter <a href="' + practice.phoneHref + '">' + practice.phoneDisplay + '</a> und wir schauen gemeinsam, was geht. Gerade wenn du ein akutes Problem hast, versuchen wir kurzfristig einen Termin zu finden. Wir sind ' + practice.hoursText + ' erreichbar.',
   },
+  {
+    q: 'Was ist der Unterschied zwischen Physiotherapie und Osteopathie?',
+    a: 'Physiotherapie arbeitet gezielt an einem bestimmten Problem – zum Beispiel Rückenschmerzen, einer Sportverletzung oder der Reha nach einer Operation. Osteopathie betrachtet den Körper ganzheitlich und sucht nach den Ursachen hinter den Beschwerden. Viele unserer Patient:innen kombinieren beides. In unserer Praxis in Berlin Moabit bekommst du <a href="/physiotherapie/">Physiotherapie</a> und <a href="/osteopathie/">Osteopathie</a> aus einer Hand.',
+  },
+  {
+    q: 'Welche Leistungen bietet eure Physiotherapie-Praxis in Moabit an?',
+    a: 'Unser Angebot reicht von <a href="/physiotherapie/krankengymnastik/">Krankengymnastik</a>, <a href="/physiotherapie/manuelle-therapie/">Manueller Therapie</a> und <a href="/physiotherapie/klassische-massage/">Massage</a> über <a href="/physiotherapie/manuelle-lymphdrainage/">Lymphdrainage</a>, Fango und Kinesio-Taping bis zur <a href="/physiotherapie/neurologische-physiotherapie/">neurologischen Physiotherapie</a> mit Bobath und PNF. Dazu kommen Osteopathie für Erwachsene, Kinder und Säuglinge sowie Hausbesuche. Eine Übersicht findest du unter <a href="/physiotherapie/">Physiotherapie</a>.',
+  },
+  {
+    q: 'Ich habe ein Rezept – was muss ich zur ersten Behandlung mitbringen?',
+    a: 'Bring dein Rezept (Heilmittelverordnung), deine Krankenkassenkarte und wenn möglich Arztberichte oder Befunde mit. Beim ersten Termin nehmen wir uns Zeit für ein ausführliches Gespräch – wir wollen verstehen, was dich belastet, und nicht nur das Rezept abarbeiten.',
+  },
+  {
+    q: 'Habt ihr Erfahrung mit MS, Parkinson oder nach einem Schlaganfall?',
+    a: 'Ja – das ist eine unserer besonderen Stärken. Wir behandeln seit vielen Jahren Menschen mit Multipler Sklerose, Parkinson und nach Schlaganfällen, unter anderem mit <a href="/physiotherapie/bobath-therapie/">Bobath-Therapie</a> und <a href="/physiotherapie/propriozeptive-neuromuskulaere-fazilitation/">PNF</a>. Mehr dazu unter <a href="/physiotherapie/neurologische-physiotherapie/">Neurologische Physiotherapie</a>.',
+  },
+  {
+    q: 'Macht ihr Hausbesuche in Moabit und Umgebung?',
+    a: 'Ja – Hausbesuche sind ein fester Teil unseres Angebots. Wenn der Weg in die Praxis nicht möglich ist, zum Beispiel nach einer Operation, mit Gehhilfe oder bei starken Schmerzen, kommen wir zu dir: in Moabit, Tiergarten, im Hansaviertel und in Charlottenburg. Alles Weitere unter <a href="/hausbesuche/">Hausbesuche</a>.',
+  },
+  {
+    q: 'Ist die Praxis barrierefrei?',
+    a: 'Ja, unsere Praxis an der Bochumer Straße 9 in Berlin Moabit ist barrierefrei zugänglich. Wenn du besondere Unterstützung bei der Anreise brauchst, ruf uns gerne vorab an: ' + '<a href="' + practice.phoneHref + '">' + practice.phoneDisplay + '</a>' + '.',
+  },
+  {
+    q: 'Sind auch Behandlungen am Samstag möglich?',
+    a: 'Wir behandeln ' + practice.hoursText + '. Wenn du unter der Woche nicht kannst, sprich uns gerne an – Samstagstermine sind nach Absprache möglich.',
+  },
 ];
 
 const stripTags = (html: string) => html.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&');
@@ -88,7 +116,9 @@ const faqSchema = {
 >
   <section class="hero">
     <div class="container hero-inner">
-      <h1>Physiotherapie<br /> mit Haltung</h1>
+      {/* H1 mit dem Suchbegriff wie auf der alten Seite; der große Claim ist nur Gestaltung */}
+      <h1 class="hero-kicker">Physiotherapie in Moabit</h1>
+      <p class="hero-claim">Physiotherapie<br /> mit Haltung</p>
       <p class="lead">
         Physiotherapie &amp; Osteopathie in Berlin Moabit. Für Privat- und Kassenpatienten.<br class="lead-br" /> Hausbesuche in Moabit,
         Hansaviertel, Tiergarten und Charlottenburg.
@@ -160,7 +190,8 @@ const faqSchema = {
       <p>
         Seit {practiceYears} Jahren begleiten wir Menschen in unserer Praxis in Berlin-Moabit mit viel Einfühlungsvermögen und
         fachlicher Vielseitigkeit. Unser Spektrum reicht von Physiotherapie und Osteopathie bis zu speziellen
-        Zusatzausbildungen für Menschen mit Erkrankungen des zentralen Nervensystems.
+        Zusatzausbildungen für Menschen mit Erkrankungen des zentralen Nervensystems. Unsere Praxis an der Bochumer Straße
+        ist barrierefrei – und wenn der Weg zu uns nicht möglich ist, kommen wir für Hausbesuche zu dir.
       </p>
       <div class="about-links">
         <a class="btn btn--pink" href="/haltung/">Unsere Haltung</a>
@@ -220,9 +251,25 @@ const faqSchema = {
     margin-top: 0.5rem;
   }
 
-  h1 {
+  /* H1 als kleine Zeile über dem Claim (wie auf der alten Seite) */
+  .hero-kicker {
+    font-family: var(--f-sans);
+    font-size: var(--fs-lead);
+    font-weight: 400;
+    line-height: 1.3;
+    letter-spacing: 0;
+    color: var(--c-ink);
+    margin-bottom: -0.5rem;
+  }
+
+  /* Claim sieht aus wie bisher die H1 */
+  .hero-claim {
+    font-family: var(--f-serif);
+    font-weight: 520;
     font-size: var(--fs-h1);
     line-height: var(--lh-tight);
+    letter-spacing: -0.02em;
+    text-wrap: balance;
   }
 
   /* 32em: „…Tiergarten“ passt noch in Zeile 2, „und“ nicht mehr – Umbruch vor „und Charlottenburg.“ in jedem Browser */

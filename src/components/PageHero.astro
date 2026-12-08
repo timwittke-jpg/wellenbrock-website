@@ -40,7 +40,7 @@ const { title, lead, crumbs, actions = true, service, hiring } = Astro.props;
         }
       </ol>
     </nav>
-    <h1>{noBreak(title)}</h1>
+    <h1><Fragment set:html={noBreak(title)} /></h1>
     {hiring === 'apply' && <HiringNote />}
     {lead && <div class="lead" set:html={lead} />}
     {

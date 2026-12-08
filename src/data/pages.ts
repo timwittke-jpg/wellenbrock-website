@@ -41,8 +41,13 @@ export const pages = JSON.parse(fillYears(JSON.stringify(raw))) as Page[];
 
 export const getPage = (path: string) => pages.find((p) => p.path === path);
 
-// Bindestrich-Wörter in Überschriften nicht trennen (geschützter Bindestrich U+2011)
-export const noBreak = (text: string) => text.replace(/(\S)-(\S)/g, '$1‑$2');
+// Bindestrich-Wörter in Überschriften nicht trennen. Gibt HTML zurück (mit set:html einsetzen):
+// das Wort mit normalem Bindestrich in <span class="nobr">, damit Google „CMD-Behandlung“ wie im Title liest
+// (früher geschützter Bindestrich U+2011 – für Suchmaschinen ein anderes Zeichen).
+const escapeHtml = (text: string) =>
+  text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+export const noBreak = (text: string) =>
+  escapeHtml(text).replace(/[^\s<>]*\S-\S[^\s<>]*/g, (word) => `<span class="nobr">${word}</span>`);
 
 // Kurzer Name ohne Ortszusatz – für Brotkrümel und Linklisten
 export const shortName = (h1: string) => h1.replace(/\s+(in\s+)?Berlin\s+Moabit$/i, '').trim();
