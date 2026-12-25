@@ -107,12 +107,24 @@ const faqSchema = {
     acceptedAnswer: { '@type': 'Answer', text: stripTags(f.a) },
   })),
 };
+
+// Website-Name für die Google-Suche (sonst zeigt Google nur die Domain); gehört nur auf die Startseite
+const websiteSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  '@id': `${practice.url}/#website`,
+  name: practice.name,
+  alternateName: practice.shortName,
+  url: `${practice.url}/`,
+  inLanguage: 'de-DE',
+  publisher: { '@id': `${practice.url}/#praxis` },
+};
 ---
 
 <Base
   title="Physiotherapie Moabit | Wellenbrock & Wernecken"
-  description={`Seit ${practiceYears} Jahren Physiotherapie in Moabit: Krankengymnastik, Manuelle Therapie, Osteopathie & neurologische Physiotherapie. Kasse & Privat. Termin anfragen.`}
-  schema={[faqSchema]}
+  description={`Physiotherapie & Osteopathie in Moabit ✓ Seit ${practiceYears} Jahren ✓ Kassenzulassung ✓ Barrierefrei ✓ Hausbesuche in Moabit, Hansaviertel & Tiergarten`}
+  schema={[websiteSchema, faqSchema]}
 >
   <section class="hero">
     <div class="container hero-inner">
@@ -146,26 +158,29 @@ const faqSchema = {
       Unsere Praxis für Physiotherapie und Osteopathie in Berlin Moabit steht seit {practiceYears} Jahren für Kompetenz,
       Einfühlungs&shy;vermögen und Therapien, die nachhaltig wirken.
     </p>
-    <ul class="facts">
-      <li>
-        <span class="fact-icon fact-icon--pink" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11z" /><circle cx="12" cy="10" r="2.3" /></svg>
-        </span>
-        <a href={practice.mapsUrl} rel="noopener">{practice.street}, {practice.postalCode} {practice.city}</a>
-      </li>
-      <li>
-        <span class="fact-icon fact-icon--peach" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M5 4h3.5l1.5 4-2 1.5a11 11 0 0 0 6.5 6.5l1.5-2 4 1.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" /></svg>
-        </span>
-        <a href={practice.phoneHref}>Tel: {practice.phoneDisplay}</a>
-      </li>
-      <li>
-        <span class="fact-icon fact-icon--pink" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" /><path d="M12 7.5V12l3 2" /></svg>
-        </span>
-        <span>{practice.hoursDisplay}</span>
-      </li>
-    </ul>
+    {/* data-nosnippet: Google soll Adresse und Telefon nicht anstelle der Meta-Beschreibung als Vorschautext zeigen */}
+    <div data-nosnippet>
+      <ul class="facts">
+        <li>
+          <span class="fact-icon fact-icon--pink" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11z" /><circle cx="12" cy="10" r="2.3" /></svg>
+          </span>
+          <a href={practice.mapsUrl} rel="noopener">{practice.street}, {practice.postalCode} {practice.city}</a>
+        </li>
+        <li>
+          <span class="fact-icon fact-icon--peach" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M5 4h3.5l1.5 4-2 1.5a11 11 0 0 0 6.5 6.5l1.5-2 4 1.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" /></svg>
+          </span>
+          <a href={practice.phoneHref}>Tel: {practice.phoneDisplay}</a>
+        </li>
+        <li>
+          <span class="fact-icon fact-icon--pink" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" /><path d="M12 7.5V12l3 2" /></svg>
+          </span>
+          <span>{practice.hoursDisplay}</span>
+        </li>
+      </ul>
+    </div>
   </section>
 
   <section class="services" aria-labelledby="leistungen">
