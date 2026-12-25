@@ -116,8 +116,8 @@ export const faqFor = (page: Page): Faq[] => {
   const duration = all.filter((s) => /dauert/.test(s));
   const costs = all.filter((s) => /Kürzel|Krankenkasse|Kassen|Selbstzahl|Zusatzversicherung|Kosten/.test(s) && !/Preise &/.test(s));
   const isOsteo = page.path.startsWith('/osteopathie/');
-  // Sonder-Leistungen: laut Hausbesuche-Seite keine Hausbesuche
-  const isSpecial = /cmd-behandlung|medical-kinesio|medical-flossing|faszientherapie/.test(page.path);
+  // Sonder-Leistungen ohne Hausbesuche (CMD-Behandlung gibt es auch als Hausbesuch)
+  const isSpecial = /medical-kinesio|medical-flossing|faszientherapie/.test(page.path);
   // reine Selbstzahler-Leistungen: kein Rezept nötig
   const isSelfPay = isOsteo || /medical-kinesio|medical-flossing|faszientherapie/.test(page.path);
   // Dauer widerspricht der Preisliste – wird noch geklärt, daher nicht als FAQ
@@ -140,7 +140,7 @@ export const faqFor = (page: Page): Faq[] => {
         : isOsteo
           ? ' Für Osteopathie bieten wir keine Hausbesuche an.'
           : isSpecial
-            ? ' Für Sonder-Leistungen bieten wir keine Hausbesuche an.'
+            ? ` Für ${name} bieten wir keine Hausbesuche an.`
             : ''),
   });
   faqs.push({

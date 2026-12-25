@@ -395,7 +395,7 @@
         "cards": [
           {
             "title": "Information",
-            "html": "<ul><li>Für einen Hausbesuch brauchst du eine ärztliche Verordnung, auf der ‚Hausbesuch‘ angekreuzt ist.</li><li>Für Osteopathie und Sonder-Leistungen bieten wir keine Hausbesuche an.</li></ul>",
+            "html": "<ul><li>Für einen Hausbesuch brauchst du eine ärztliche Verordnung, auf der ‚Hausbesuch‘ angekreuzt ist.</li><li>Für Osteopathie und Sonder-Leistungen bieten wir keine Hausbesuche an. Ausnahme: Die CMD-Behandlung machen wir auch bei dir zu Hause.</li></ul>",
             "buttons": []
           }
         ],
@@ -627,7 +627,7 @@
     "title": "Osteopathie Berlin Moabit | Wellenbrock & Wernecken",
     "description": "Osteopathie Berlin Moabit – ganzheitliche Behandlung bei Schmerzen, Verdauungsbeschwerden & mehr. {jahreOsteo} Jahre Erfahrung. Termin: {telefon}",
     "h1": "Osteopathie",
-    "lead": "",
+    "lead": "<p>Unsere Osteopathie in Berlin-Moabit richtet sich an Menschen, die nicht nur Symptome lindern, sondern ganzheitlich behandelt werden möchten. Mit sanften manuellen Techniken bringen wir deinen Körper ins Gleichgewicht, fördern die Selbstheilungskräfte und stärken dein Wohlbefinden – in unserer Praxis in Moabit.</p>",
     "sections": [
       {
         "heading": "Osteopathie in Berlin-Moabit",
@@ -679,7 +679,7 @@
     "title": "Craniosacrale Osteopathie Berlin Moabit | Wellenbrock & Wernecken",
     "description": "Craniosacrale Osteopathie Berlin Moabit – sanfte Behandlung bei Kopfschmerzen, Stress & Schlafproblemen. {jahreOsteo} Jahre Erfahrung. {telefon}",
     "h1": "Craniosacrale Osteopathie",
-    "lead": "",
+    "lead": "<p>Die craniosacrale Osteopathie konzentriert sich auf die Behandlung von feinen Bewegungen der Schädelknochen, des Kreuzbeins und der dazugehörigen Bindegewebshäute. Mit manuellen Techniken fördern wir den freien Fluss der Flüssigkeitssysteme an der Wirbelsäule bis zum Kreuzbein sowie im Schädel. Gerne behandeln wir dich in unserer Praxis in Berlin-Moabit.</p>",
     "sections": [
       {
         "heading": "Warum Craniosacrale Osteopathie?",
@@ -728,7 +728,7 @@
     "title": "Osteopathie für Kinder Berlin Moabit | Wellenbrock & Wernecken",
     "description": "Osteopathie für Kinder in Berlin Moabit. Sanfte Behandlung mit viel Erfahrung und individueller Begleitung.",
     "h1": "Osteopathie für Kinder",
-    "lead": "",
+    "lead": "<p>Kinder entwickeln sich schnell – und manchmal entstehen dabei kleine Stolpersteine. Osteopathie bietet eine sanfte Möglichkeit, die natürliche Entwicklung zu unterstützen und Beschwerden zu lindern. In unserer Praxis in Berlin-Moabit behandeln wir Kinder mit viel Erfahrung, Ruhe und Einfühlungsvermögen – vom Säuglingsalter bis zur Jugend.</p>",
     "sections": [
       {
         "heading": "Warum Osteopathie für Kinder?",
@@ -777,7 +777,7 @@
     "title": "Parietale Osteopathie Berlin Moabit | Wellenbrock & Wernecken",
     "description": "Parietale Osteopathie in Berlin Moabit: Behandlung von Beschwerden des Bewegungsapparats. Erfahre mehr über unsere ganzheitliche Therapie.",
     "h1": "Parietale Osteopathie",
-    "lead": "",
+    "lead": "<p>Die parietale Osteopathie ist ein Teilgebiet der Osteopathie. Sie konzentriert sich auf die Erkennung und Behandlung von Störungen des Muskel-Skelett-Systems. Mit manuellen Techniken beseitigen wir Störungen in den einzelnen Strukturen des Bewegungsapparates. Gerne behandeln wir dich in unserer Praxis in Berlin-Moabit.</p>",
     "sections": [
       {
         "heading": "Warum Parietale Osteopathie?",
@@ -826,7 +826,7 @@
     "title": "Viszerale Osteopathie Berlin Moabit | Wellenbrock & Wernecken",
     "description": "Viszerale Osteopathie in Berlin Moabit: Sanfte Behandlung für innere Organe und Faszien. Ganzheitliche Therapie in unserer Praxis.",
     "h1": "Viszerale Osteopathie",
-    "lead": "",
+    "lead": "<p>Die viszerale Osteopathie behandelt Störungen der inneren Organe und ihrer umgebenden Strukturen. Mit sanften manuellen Techniken lösen wir Einschränkungen und unterstützen das natürliche Zusammenspiel deines Körpers – bei Verdauungsproblemen, Bauchschmerzen oder chronischen Rückenschmerzen mit Organbeteiligung. Wir behandeln dich in unserer Praxis an der Bochumer Straße 9 in Berlin Moabit.</p>",
     "sections": [
       {
         "heading": "Warum Viszerale Osteopathie?",
@@ -875,7 +875,7 @@
     "title": "Physiotherapie Berlin Moabit | Wellenbrock & Wernecken",
     "description": "Physiotherapie in Berlin Moabit ✓ Manuelle Therapie ✓ Krankengymnastik ✓ Kassenzulassung ✓ Hausbesuche in Moabit, Hansaviertel & Tiergarten",
     "h1": "Physiotherapie in Moabit",
-    "lead": "",
+    "lead": "<p>In unserer Physiotherapie-Praxis in Berlin Moabit kombinieren wir klassische Krankengymnastik mit spezialisierten Methoden wie Bobath und PNF. Deine Therapie gestalten wir individuell nach deinen Zielen – in der Praxis oder als Hausbesuch in Charlottenburg, Hansaviertel und Tiergarten.</p>",
     "sections": [
       {
         "heading": "Physiotherapie in Berlin-Moabit: unsere Basisleistungen",
@@ -1009,7 +1009,7 @@
     "title": "Atemtherapie Berlin Moabit | Wellenbrock & Wernecken",
     "description": "Atemtherapie in Berlin Moabit: Behandlung bei Atembeschwerden und zur Unterstützung von Lunge & Wohlbefinden. Individuell & professionell.",
     "h1": "Atemtherapie in Berlin Moabit",
-    "lead": "",
+    "lead": "<p>Atemtherapie in Berlin Moabit – gezielte Therapie für Lunge, Atemmuskulatur und Lebensqualität. Wir unterstützen dich bei chronischen Atemwegserkrankungen, nach Operationen oder bei eingeschränkter Lungenfunktion – mit Techniken, die du auch zu Hause anwenden kannst. In unserer Praxis in Moabit oder als Hausbesuch in Charlottenburg, Hansaviertel und Tiergarten.</p>",
     "sections": [
       {
         "heading": "Warum Atem-Therapie?",
@@ -1070,7 +1070,7 @@
     "title": "Bobath-Therapie Berlin Moabit | Wellenbrock & Wernecken",
     "description": "Bobath-Therapie in Berlin Moabit: Spezialisierte Behandlung bei neurologischen Erkrankungen. Erfahren & einfühlsam. Jetzt Termin vereinbaren.",
     "h1": "Bobath-Therapie in Berlin Moabit",
-    "lead": "",
+    "lead": "<p>Die Bobath-Therapie hilft Erwachsenen mit Erkrankungen des Nervensystems. Zum Beispiel nach einem Schlaganfall, bei MS oder Parkinson. Wir unterstützen dich mit gezielten Übungen und Bewegungen aus dem Alltag. So kannst du verlorene Fähigkeiten zurückgewinnen oder neue Bewegungen lernen. Gerne behandeln wir dich in unserer Praxis in Berlin-Moabit oder bei Hausbesuchen, z. B. in Charlottenburg, Hansaviertel oder Tiergarten.</p>",
     "sections": [
       {
         "heading": "Warum Bobath-Therapie?",
@@ -1131,7 +1131,7 @@
     "title": "CMD-Behandlung Berlin Moabit | Wellenbrock & Wernecken",
     "description": "CMD-Behandlung in Berlin Moabit: Physiotherapie bei Kieferbeschwerden & craniomandibulärer Dysfunktion. Jetzt Termin vereinbaren.",
     "h1": "CMD-Behandlung in Berlin Moabit",
-    "lead": "",
+    "lead": "<p>CMD-Behandlung in Berlin Moabit – gezielte Therapie bei Kiefergelenksbeschwerden, Zähneknirschen und Kopfschmerzen. Wir behandeln kraniomandibuläre Dysfunktionen ganzheitlich mit manuellen Techniken, die Kiefer, Nacken und Wirbelsäule in Einklang bringen. Individuell und einfühlsam – in unserer Praxis in Moabit oder als Hausbesuch.</p>",
     "sections": [
       {
         "heading": "Warum CMD-Behandlung?",
@@ -1192,7 +1192,7 @@
     "title": "Fango-Behandlung Berlin Moabit | Wellenbrock & Wernecken",
     "description": "Fangotherapie Berlin Moabit – wohltuende Wärmebehandlung für Muskeln & Gelenke. Ergänzung zu Physiotherapie & Osteopathie.",
     "h1": "Fango-Behandlung Berlin Moabit",
-    "lead": "",
+    "lead": "<p>Fango-Behandlung in Berlin Moabit – Wärme, die tief wirkt. Vulkanisches Heilgestein wärmt Muskeln und Gelenke, löst Verspannungen und bereitet deinen Körper optimal auf die anschließende Therapie vor. Eine wohltuende Ergänzung, individuell in deine Behandlung eingebunden – in unserer Praxis in Moabit.</p>",
     "sections": [
       {
         "heading": "Warum Fango-Behandlung?",
@@ -1253,7 +1253,7 @@
     "title": "Faszientherapie Berlin Moabit | Wellenbrock & Wernecken",
     "description": "Faszientherapie in Berlin Moabit: Behandlung & Training für mehr Beweglichkeit, weniger Schmerzen & bessere Körperhaltung.",
     "h1": "Faszientherapie in Berlin Moabit",
-    "lead": "",
+    "lead": "<p>Faszien sind das Bindegewebe, das die Muskeln umhüllt. Wenn sie verkleben oder verhärten, kann das zu Schmerzen und eingeschränkter Beweglichkeit führen. Mit sanften bis intensiven manuellen Techniken lösen wir diese Verhärtungen. Gerne behandeln wir dich in unserer Praxis in Berlin-Moabit.</p>",
     "sections": [
       {
         "heading": "Warum Faszientherapie?",
@@ -1314,7 +1314,7 @@
     "title": "Heißluft-Therapie Berlin Moabit | Wellenbrock & Wernecken",
     "description": "Heißluft-Therapie in Berlin Moabit: Wärmetherapie zur Muskelentspannung & Schmerzlinderung. Ideal als Ergänzung zur Physiotherapie.",
     "h1": "Heißluft-Therapie in Berlin Moabit",
-    "lead": "",
+    "lead": "<p>Heißluft ist Wärmetherapie mit Infrarotlicht. Sie wird eingesetzt, um verspannte Muskeln zu lockern und Schmerzen zu lindern. Die Behandlung ist einfach und effektiv. Gerne behandeln wir dich in unserer Praxis in Berlin-Moabit oder bei Hausbesuchen, z. B. in Charlottenburg, Hansaviertel oder Tiergarten.</p>",
     "sections": [
       {
         "heading": "Warum Heißluft-Therapie?",
@@ -1375,7 +1375,7 @@
     "title": "Kälte-Therapie Berlin Moabit | Wellenbrock & Wernecken",
     "description": "Kältetherapie in Berlin Moabit: Eisbehandlung gegen Schmerzen und Schwellungen. Jetzt Termin bei Wellenbrock & Wernecken nahe Turmstraße.",
     "h1": "Kälte-Therapie in Berlin Moabit",
-    "lead": "",
+    "lead": "<p>Kälte-Therapie in Berlin Moabit – gezielte Kälte gegen Schmerz und Entzündung. Bei akuten Verletzungen, Schwellungen oder entzündlichen Beschwerden wirkt Kälte schnell und effektiv – als eigenständige Behandlung oder ergänzend zu deiner Therapie. In unserer Praxis in Moabit.</p>",
     "sections": [
       {
         "heading": "Warum Kälte-Therapie?",
@@ -1436,7 +1436,7 @@
     "title": "Klassische Massagetherapie Berlin Moabit | Wellenbrock & Wernecken",
     "description": "Klassische Massage Berlin Moabit: Entspannung & Schmerzlinderung mit Massage. Physiotherapie nahe Turmstraße – jetzt informieren.",
     "h1": "Klassische Massagetherapie in Berlin Moabit",
-    "lead": "",
+    "lead": "<p>Klassische Massagen sind mehr als nur Entspannung: Sie helfen gezielt bei Verspannungen und Muskelverhärtungen. Gerne behandeln wir dich in unserer Praxis in Berlin-Moabit oder bei Hausbesuchen, z. B. in Charlottenburg, Hansaviertel oder Tiergarten.</p>",
     "sections": [
       {
         "heading": "Warum Klassische Massage?",
@@ -1497,7 +1497,7 @@
     "title": "Krankengymnastik für Kinder Berlin Moabit | Wellenbrock & Wernecken",
     "description": "Krankengymnastik für Kinder in Berlin Moabit: Unterstützung bei Haltung, Entwicklung und Beschwerden. Wellenbrock & Wernecken – jetzt Termin vereinbaren.",
     "h1": "Krankengymnastik für Kinder in Berlin Moabit",
-    "lead": "",
+    "lead": "<p>Krankengymnastik für Kinder in Berlin Moabit – spielerisch, einfühlsam, wirksam. Wir unterstützen Kinder dabei, motorische Fähigkeiten zu entwickeln, Haltungsschwächen zu korrigieren und Bewegungsfreude zurückzugewinnen. Jede Behandlung orientiert sich am Tempo und den Zielen deines Kindes. In unserer Praxis in Moabit oder als Hausbesuch in Charlottenburg, Hansaviertel und Tiergarten.</p>",
     "sections": [
       {
         "heading": "Warum Krankengymnastik für Kinder?",
@@ -1558,7 +1558,7 @@
     "title": "Krankengymnastik Berlin Moabit | Wellenbrock & Wernecken",
     "description": "Physiotherapie Krankengymnastik Berlin Moabit: Übungen für Gesundheit, Kraft und Beweglichkeit. Praxis nahe Turmstraße.",
     "h1": "Krankengymnastik in Berlin Moabit",
-    "lead": "",
+    "lead": "<p>Krankengymnastik in Berlin Moabit – gezielte Therapie durch Bewegung. Mit individuell abgestimmten Übungen stärken wir deine Kraft, Beweglichkeit und Koordination – damit du Schmerzen lindest und langfristig beschwerdefrei bleibst. Wir behandeln dich in unserer Praxis in Moabit oder kommen zu dir: Hausbesuche in Charlottenburg, Hansaviertel und Tiergarten.</p>",
     "sections": [
       {
         "heading": "Warum Krankengymnastik?",
@@ -1619,7 +1619,7 @@
     "title": "Manuelle Lymphdrainage Berlin Moabit | Wellenbrock & Wernecken",
     "description": "Lymphdrainage in Berlin Moabit: Unterstützung bei Lymphstau, Ödemen und nach Operationen. Wellenbrock & Wernecken – jetzt Termin vereinbaren.",
     "h1": "Manuelle Lymphdrainage in Berlin Moabit",
-    "lead": "",
+    "lead": "<p>Manuelle Lymphdrainage in Berlin Moabit – sanfte Therapie bei Schwellungen und Ödemen. Mit rhythmischen Grifftechniken regen wir den Lymphfluss an, reduzieren Schwellungen und unterstützen dein Immunsystem. Individuell auf dein Beschwerdebild abgestimmt – in unserer Praxis in Moabit oder als Hausbesuch in Charlottenburg, Hansaviertel und Tiergarten.</p>",
     "sections": [
       {
         "heading": "Warum Manuelle Lymphdrainage?",
@@ -1672,7 +1672,7 @@
     "title": "Manuelle Therapie Berlin Moabit | Wellenbrock & Wernecken",
     "description": "Manuelle Therapie in Berlin Moabit: Linderung von Schmerzen und Blockaden durch gezielte Handgriffe. Wellenbrock & Wernecken nahe Turmstraße.",
     "h1": "Manuelle Therapie in Berlin Moabit",
-    "lead": "",
+    "lead": "<p>Manuelle Therapie in Berlin Moabit – gezielte Handgriffe für mehr Beweglichkeit und weniger Schmerz. Wir behandeln Blockaden und Funktionsstörungen an Gelenken und Wirbelsäule – präzise, schonend und auf dich abgestimmt. In unserer Praxis in Moabit oder als Hausbesuch in Charlottenburg, Hansaviertel und Tiergarten.</p>",
     "sections": [
       {
         "heading": "Warum Manuelle Therapie?",
@@ -1733,7 +1733,7 @@
     "title": "Medical Flossing Berlin Moabit | Wellenbrock & Wernecken",
     "description": "Medical Flossing in Berlin Moabit: Kompressionstechnik zur Schmerzlinderung und für mehr Beweglichkeit. Wellenbrock & Wernecken nahe Turmstraße.",
     "h1": "Medical Flossing in Berlin Moabit",
-    "lead": "",
+    "lead": "<p>Beim Medical Flossing nutzen wir elastische Bänder, um Gelenke und Muskeln gezielt zu komprimieren. So verbessern wir deine Durchblutung und deine Beweglichkeit. Gerne behandeln wir dich in unserer Praxis in Berlin-Moabit.</p>",
     "sections": [
       {
         "heading": "Warum Medical Flossing-Therapie?",
@@ -1794,7 +1794,7 @@
     "title": "Medical Kinesio-Taping Berlin Moabit | Wellenbrock & Wernecken",
     "description": "Medical Kinesio-Taping in Berlin Moabit: Tape zur Entlastung und Stabilisierung von Muskeln und Gelenken. Nahe Turmstraße – jetzt Termin sichern.",
     "h1": "Medical Kinesio-Taping in Berlin Moabit",
-    "lead": "",
+    "lead": "<p>Medical Kinesio-Taping ist eine Behandlung, bei der elastisches Tape auf betroffene Stellen angebracht wird. Dadurch stabilisieren wir deine Gelenke und lindern Schmerzen. Die Behandlung hilft Menschen mit chronischen Beschwerden oder nach Verletzungen. Sie kann aber auch Sportler:innen im Training und im Wettbewerb unterstützen. Gerne behandeln wir dich in unserer Praxis in Berlin-Moabit.</p>",
     "sections": [
       {
         "heading": "Warum Medical Kinesio-Taping?",
@@ -1855,7 +1855,7 @@
     "title": "PNF-Therapie Berlin Moabit | Wellenbrock & Wernecken",
     "description": "PNF (Propriozeptive neuromuskuläre Fazilitation) in Berlin Moabit: individuelle Physiotherapie bei neurologischen Erkrankungen. Wellenbrock & Wernecken.",
     "h1": "PNF-Therapie in Berlin Moabit",
-    "lead": "",
+    "lead": "<p>PNF-Therapie in Berlin Moabit – gezielte Aktivierung von Muskeln und Nerven für mehr Kraft, Koordination und Beweglichkeit. Die PNF-Methode nutzt natürliche Bewegungsmuster, um dein neuromuskuläres System zu trainieren – wirksam bei Schmerzen, Bewegungseinschränkungen und in der neurologischen Rehabilitation. In unserer Praxis in Moabit oder als Hausbesuch in Charlottenburg, Hansaviertel und Tiergarten.</p>",
     "sections": [
       {
         "heading": "Warum Propriozeptive neuromuskuläre Fazilitation?",
